@@ -216,5 +216,8 @@ li {
   font-size: 15px;
   line-height: 1.5;
 }
-
+.error{
+  color:#fff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
 

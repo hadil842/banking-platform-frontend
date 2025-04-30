@@ -102,12 +102,16 @@ session_start();
                 <h6>Welcome to Fixies</h6>
                 <h2>We Can <em>Fix your machine</em> &amp; <span>It is</span> Guaranteed</h2>
                 <p>Fixies is a professional company that gives you the fastest service you need with highly professional emplyees.</p>
-                <form id="search" action="#" method="GET">
+                <form >
                   <fieldset>
-                    <input type="address" name="address" class="email"  autocomplete="on" required>
+                  <a href="machine.php" class="oval-button">Go To Forum</a>
                   </fieldset>
+                </form>
+                <p>Already dropped off a machine for some TLC ? </p>
+                <form >
                   <fieldset>
-                    <button type="submit" class="main-button" ><a href="machine.php">Go To Forum</a></button>
+                  <a href="indexfact.php" class="oval-button">Get your bill</a>
+
                   </fieldset>
                 </form>
               </div>

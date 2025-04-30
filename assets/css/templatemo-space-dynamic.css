@@ -1584,3 +1584,21 @@ responsive
     margin-left: 0px;
   }
 }
+.oval-button {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: #007BFF;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none; /* removes underline */
+  border-radius: 999px; /* makes it oval */
+  transition: background-color 0.3s ease;
+}
+
+.oval-button:hover {
+  background-color: #0056b3;
+  color: #ffffff;
+}
+

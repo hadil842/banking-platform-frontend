@@ -69,7 +69,7 @@ $conn->close();
 
     <?php if ($submitted): ?>
       <div class="material-details">
-      <p style="text-align: center;font-size:larger"> Submission successful!</p>
+      <p style="text-align: center;font-size:larger;"> Submission successful!</p>
         <ul>
           <li >User ID:<?= htmlspecialchars($submitted_data['user_id']) ?></li>
           <li>Machine Type:<?= htmlspecialchars($submitted_data['type_name']) ?></li>
