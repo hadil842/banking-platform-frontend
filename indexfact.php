@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['submit2'])) {
     $id2 = isset($_POST['id2']) ? (int)$_POST['id2'] : 0;
 
     if ($id2 > 0) {
-        $stmt = $conn->prepare("SELECT id_fac,date,prix_pieces,prix_main_oeuv,MONTANT_TOTAL FROM facture WHERE id_c = ?");
+        $stmt = $conn->prepare("SELECT id_fac,date_depo,prix_pieces,prix_main_oeuv,MONTANT_TOTAL FROM facture WHERE id_c = ?");
         $stmt->bind_param("i", $id2);
 
         if ($stmt->execute()) {
@@ -28,14 +28,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['submit2'])) {
                     </div>
                 ";
             } else {
-                $message = "<span class='error'><p >No facture found with the provided ID.</p></span>";
+                $message = "<p >No facture found with the provided ID.</p>";
             }
         } else {
-            $message = "<span class='error'><p >Error executing the query: " . $stmt->error . "</p></span>";
+            $message = "<p >Error executing the query: " . $stmt->error . "</p>";
         }
         $stmt->close();
     } else {
-        $message = "<span class='error'><p><strong>Invalid material ID.</strong></p></span>";
+        $message = "<p><strong>Invalid material ID.</strong></p>";
     }
 }
 ?>

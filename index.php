@@ -111,7 +111,6 @@ session_start();
                 <form >
                   <fieldset>
                   <a href="indexfact.php" class="oval-button">Get your bill</a>
-
                   </fieldset>
                 </form>
               </div>
